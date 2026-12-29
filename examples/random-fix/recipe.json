@@ -1,0 +1,19 @@
+{
+  "about": "A bug fix: SHIFT + DROP on a dbox drum sound randomises its 24 sounds, which OS 1.7.3 leaves as they were. One place of the firmware, no option, no page, no need of the base.",
+  "name": "random fix",
+  "version": 1,
+  "interface": 1,
+  "build": "random_fix_v1",
+  "sources": [
+    "examples/random-fix/random_fix.cpp",
+    "examples/random-fix/random_fix_table.s"
+  ],
+  "works_with": [],
+  "serves": [],
+  "exports": [],
+  "pictures": [],
+  "marks": [],
+  "named": true,
+  "sum": true,
+  "path": null
+}

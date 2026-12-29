@@ -1,0 +1,39 @@
+{
+ "schema": 2,
+ "id": "op1f-1.7.3-random-fix",
+ "device": "OP-1 Field",
+ "firmware_version": "1.7.3+0",
+ "cpu": "bf703",
+ "about": [
+  "The one place where the pack `random fix` changes OS 1.7.3+0 of the OP-1 Field. No byte of the firmware is in this file."
+ ],
+ "stock_sha256": "d134eb1ac7ad88e8370d988329cd5d7419f016005b1d269034f9cf7166fad0ec",
+ "stock_bytes": 2079016,
+ "module_base": "0x8d2e4234",
+ "reserved_bytes": 2097152,
+ "patches": [
+  {
+   "address": "0x8d4e9a20",
+   "length": 8,
+   "sum": "0x02825a59",
+   "group": "random fix",
+   "name": "In the random job: the call that looks up `lfo_active` in the sound, made once a run."
+  }
+ ],
+ "image": [],
+ "tables": [
+  {
+   "file": "examples/random-fix/random_fix_table.s",
+   "part": "random fix",
+   "symbol": "op1f_boot_table",
+   "entries": [
+    {
+     "address": "0x8d4e9a20",
+     "form": "call",
+     "target": "random_fix_lookup",
+     "does": "Randomises the 24 sounds of a dbox drum sound, then makes the lookup the firmware asked for."
+    }
+   ]
+  }
+ ]
+}
