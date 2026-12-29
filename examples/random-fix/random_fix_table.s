@@ -11,6 +11,10 @@
 .type op1f_boot_table, STT_OBJECT
 op1f_boot_table:
     .long 0x00000012, 0x8d4e9a20, random_fix_lookup, 0x02825a59, 0    /* Randomises the 24 sounds of a dbox drum sound, then makes the lookup the firmware asked for. */
+    .long 0x00000012, 0x8d4e9d0a, random_fix_drum, 0x669c7cfa, 0    /* Draws among the unit's effects and the packs', then flags the slot. */
+    .long 0x00000012, 0x8d4e9d14, random_fix_synth, 0x477563de, 0    /* Draws among the unit's effects and the packs', then flags the slot. */
+    .long 0x00000012, 0x8c0b2002, random_fix_drum_applied, 0xd53753a4, 0    /* Ends the apply, then picks the effect a random drew. */
+    .long 0x00000012, 0x8c0b20a6, random_fix_synth_applied, 0xd53753a4, 0    /* Ends the apply, then picks the effect a random drew. */
 .size op1f_boot_table, .-op1f_boot_table
 .global op1f_boot_table_end
 .type op1f_boot_table_end, STT_OBJECT

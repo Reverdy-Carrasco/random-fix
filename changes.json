@@ -1,3 +1,4 @@
 {"changes": [
+  {"version": 2, "date": "2026-12-29", "items": ["SHIFT + DROP also draws among the effects of your installed packs, on synth and drum sounds, with random settings.", "Two randoms in a row no longer give the same engine values.", "The pack now needs open-field's base, which every unit with open-field has."]},
   {"version": 1, "date": "2026-12-29", "items": ["SHIFT + DROP on a dbox drum kit randomizes all 24 sounds, not only the envelope, the effect and the LFO."]}
 ]}
